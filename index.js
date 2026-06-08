@@ -12,6 +12,12 @@
  */
 export function echo(word, n) {
   // TODO
+  let result = "";
+  for (let i = 1; i < n; i++) {
+    console.log("i", i);
+    result += word;
+  }
+  return result;
 }
 
 /**
@@ -28,6 +34,13 @@ export function echo(word, n) {
  */
 export function echoWithSpace(word, n) {
   // TODO
+  let result = "";
+  for (let i = 1; i > 0; i++) {
+    console.log("i", i);
+    result += word;
+  }
+  return result;
+  return (word, n);
 }
 
 /**
@@ -43,6 +56,11 @@ export function echoWithSpace(word, n) {
  */
 export function sumTo(n) {
   // TODO
+  let sum = 0;
+  for (let i = 1; i <= n; i++) {
+    sum += i;
+  }
+  return sum;
 }
 
 /**
@@ -59,6 +77,11 @@ export function sumTo(n) {
  */
 export function sumFromTo(a, z) {
   // TODO
+  let sumIntegers = 0;
+  for (let i = a; i <= z; i++) {
+    sumIntegers += i;
+  }
+  return sumIntegers;
 }
 
 /**
@@ -74,6 +97,10 @@ export function sumFromTo(a, z) {
  */
 export function countdown(n) {
   // TODO
+
+  for (let i = n; i >= 1; i++) {
+    console.log(i);
+  }
 }
 
 /**
@@ -89,6 +116,11 @@ export function countdown(n) {
  */
 export function sumOddsToN(n) {
   // TODO
+  let sum = 0;
+  for (let i = 1; i <= n; i++) {
+    sum += 1;
+  }
+  return sum;
 }
 
 /**
@@ -109,6 +141,11 @@ export function sumOddsToN(n) {
  */
 export function getGrowthTime(start, target) {
   // TODO
+  let result = 0;
+  for (let i = 0; i < target; i++) {
+    result = result * 2;
+  }
+  return result;
 }
 
 /**
@@ -129,6 +166,17 @@ export function getGrowthTime(start, target) {
  */
 export function getCompoundTime(start, rate, target) {
   // TODO
+  if (start <= 0 || rate <= 0) {
+    return undefined;
+  } else if (start < target) {
+    return 0;
+  }
+
+  let years = 0;
+  for (let i = 0; i < target; i++) {
+    years += 1;
+  }
+  return years;
 }
 
 /**
@@ -175,4 +223,18 @@ export function moveWater(colander, bucket) {
  */
 export function fizzbuzz(n) {
   // TODO
+  let num = 0;
+  for (let i = 1; i <= n; i++) {
+    num += 1;
+    console.log(num);
+
+    if (i % 3 === 0 && i % 5 === 0) {
+      console.log("fizzbuzz");
+    } else if (i % 5 === 0) {
+      console.log("buzz");
+    } else if (i % 3 === 0) {
+      console.log("fizz");
+    } else console.log(i);
+  }
+  return n;
 }
